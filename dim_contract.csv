@@ -1,0 +1,5 @@
+contract_id,vendor_id,contract_name,start_date,end_date,annual_value,contracted_seats,renewal_notice_days,auto_renew
+C01,V01,Bloomberg Enterprise Agreement FY25-27,2024-09-01,2026-08-31,1152000,42,90,Y
+C02,V02,LSEG Workspace & Data Feeds Agreement,2025-01-01,2026-12-31,715000,30,60,Y
+C03,V03,S&P Capital IQ Enterprise License,2025-04-01,2027-03-31,396000,22,60,N
+C04,V04,FactSet Workstation & API Agreement,2025-10-01,2026-09-30,336000,16,90,N

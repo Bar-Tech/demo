@@ -1,0 +1,13 @@
+asset_id,vendor_id,asset_name,asset_type,unit_of_measure,overlap_group
+A01,V01,Bloomberg Terminal Seat,Seat/License,seat,
+A02,V01,B-PIPE Real-Time Market Data Feed,Data Feed,instrument-month,REALTIME_PRICING
+A03,V01,Bloomberg API (BLPAPI) Bundle,API Bundle,query,
+A04,V02,Eikon/Workspace Seat,Seat/License,seat,
+A05,V02,Elektron Real-Time Data Feed,Data Feed,instrument-month,REALTIME_PRICING
+A06,V02,Datastream Macro/Historical Feed,Data Feed,instrument-month,
+A07,V03,Capital IQ Pro Seat,Seat/License,seat,
+A08,V03,Compustat Fundamentals Feed,Data Feed,instrument-month,FUNDAMENTALS
+A09,V03,S&P Ratings API,API Bundle,query,
+A10,V04,FactSet Workstation Seat,Seat/License,seat,
+A11,V04,FactSet Fundamentals Feed,Data Feed,instrument-month,FUNDAMENTALS
+A12,V04,FactSet API (Formula/OnDemand),API Bundle,query,
